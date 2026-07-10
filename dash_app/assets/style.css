@@ -1,0 +1,74 @@
+:root {
+  --wine-red: #7B2D3E;
+  --wine-gold: #C9A24B;
+  --wine-cream: #FAF6F0;
+  --wine-charcoal: #2E2A27;
+}
+
+body {
+  background-color: var(--wine-cream);
+  font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+  color: var(--wine-charcoal);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.kpi-card {
+  background: white;
+  border-radius: 10px;
+  padding: 18px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.kpi-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--wine-red);
+}
+
+.kpi-label {
+  font-size: 0.85rem;
+  color: #6b6560;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.page-title {
+  color: var(--wine-red);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.page-subtitle {
+  color: #6b6560;
+  margin-bottom: 24px;
+}
+
+.control-panel {
+  background: white;
+  border-radius: 10px;
+  padding: 16px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  margin-bottom: 18px;
+}
+
+.insight-box {
+  background: white;
+  border-left: 4px solid var(--wine-gold);
+  border-radius: 6px;
+  padding: 14px 18px;
+  margin-top: 10px;
+  margin-bottom: 24px;
+}
+
+.chart-card {
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  margin-bottom: 20px;
+}
